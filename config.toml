@@ -1,0 +1,18 @@
+[google]
+service_account_file = "djscraping-6a46e9cc1624.json"
+spreadsheet_id = "1XTDdZs9DVJ0G1QZvb7XxpEVsmcXB_v1QaFUS_yvb-T0"
+scopes = ["https://www.googleapis.com/auth/spreadsheets"]
+
+[sheets]
+creation = "Creation - INT"
+name_change = "Name Change - INT"
+relationship_bulk_update = "Relationship Bulk Update"
+
+[chrome]
+profile_dir = "C:\\Users\\chongjinsheng\\AppData\\Local\\Google\\Chrome\\User Data"
+profile_name = "Default"
+
+[app]
+create_url = "https://dmi.int.dowjones.com/entity"
+search_url = "https://dmi.int.dowjones.com/search"
+manage_rel_base_url = "https://dmi.int.dowjones.com/managerelationship?entityids="
