@@ -12,7 +12,7 @@ Three tasks are available, picked from a menu after you launch the tool:
 | Name Change | Updates entity names + adds Formerly Known As | Name Change - INT |
 | Relationship Bulk Update | Bulk-assigns Branch/Main Entity relationships | Relationship Bulk Update |
 
-**Quickest way to run it:** double-click `run_dmi_tool.bat` in the `DJ_Automation_Projects` folder. It sets up everything automatically and shows you a menu to pick a task — see [Quick Start](#quick-start) below.
+**Quickest way to run it:** double-click `run_dmi_tool.bat` in the `DMI_Agent` folder. It sets up everything automatically and shows you a menu to pick a task — see [Quick Start](#quick-start) below.
 
 ---
 
@@ -28,7 +28,7 @@ Three tasks are available, picked from a menu after you launch the tool:
 
 ### Every time you want to run the tool
 
-1. Double-click **`run_dmi_tool.bat`** in the `DJ_Automation_Projects` folder.
+1. Double-click **`run_dmi_tool.bat`** in the `DMI_Agent` folder.
    - First run only: it creates a virtual environment and installs dependencies automatically — this can take a minute or two.
    - It then shows a menu:
      ```
@@ -56,12 +56,12 @@ If you're using `run_dmi_tool.bat`, you can skip this — it does all of this fo
 
 ### Step 1: Clone or download the project
 
-Place the `DJ_Automation_Projects` folder on your machine (e.g. your Desktop).
+Place the `DMI_Agent` folder on your machine (e.g. your Documents folder).
 
 ### Step 2: Open a terminal in the DMI_Agent folder
 
 ```
-cd C:\Users\<YourUsername>\Desktop\DJ_Automation_Projects\DMI_Agent
+cd C:\Users\<YourUsername>\Documents\DMI_Agent
 ```
 
 ### Step 3: Create a virtual environment (first time only)
@@ -97,7 +97,7 @@ Every time you want to run the tool this way:
 ### 1. Open terminal and activate the environment
 
 ```
-cd C:\Users\<YourUsername>\Desktop\DJ_Automation_Projects\DMI_Agent
+cd C:\Users\<YourUsername>\Documents\DMI_Agent
 .venv\Scripts\activate
 ```
 
